@@ -62,6 +62,13 @@ description: 개발 & 자기개발 노트 모음
   </ul>
 </details>
 
+<details>
+  <summary><strong>실무 경험</strong> — 유지보수 현장에서 배운 것</summary>
+  <ul>
+    <li><a href="개발/실무경험/유지보수%20실무에서%20배운%20것.html">유지보수 실무에서 배운 것</a></li>
+  </ul>
+</details>
+
 ## 개발 포트폴리오
 
 - [Programmers Helper](개발포트폴리오/Programmers%20Helpder%20포트폴리오.html) — IntelliJ 생산성 플러그인
