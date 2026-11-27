@@ -26,6 +26,7 @@ description: 개발 & 자기개발 노트 모음
 <details>
   <summary><strong>Spring · Web 기술</strong></summary>
   <ul>
+    <li><a href="개발/spring%20web%20기술/REST%20API%20설계%20정리.html">REST API 설계 정리 (Design Rulebook 현대판)</a></li>
     <li><a href="개발/spring%20web%20기술/수십억건에서queryDSL사용하기.html">수십억 건에서 QueryDSL 사용하기</a></li>
     <li><a href="개발/spring%20web%20기술/채팅%20정리.html">채팅(WebSocket/STOMP) 정리</a></li>
   </ul>
