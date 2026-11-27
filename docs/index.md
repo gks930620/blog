@@ -45,6 +45,14 @@ description: 개발 & 자기개발 노트 모음
 </details>
 
 <details>
+  <summary><strong>보안</strong> — 웹 보안 취약점과 대응</summary>
+  <ul>
+    <li><a href="개발/보안/XSS%20정리.html">XSS(Cross-Site Scripting) 정리</a></li>
+    <li><a href="개발/보안/에디터%20HTML%20저장과%20XSS.html">에디터 HTML 저장과 XSS</a></li>
+  </ul>
+</details>
+
+<details>
   <summary><strong>배포 및 서버 구조</strong></summary>
   <ul>
     <li><a href="개발/배포및서버구조/paas%20saas%20serverless.html">PaaS / SaaS / Serverless</a></li>
